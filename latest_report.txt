@@ -1,13 +1,13 @@
-[HC] License Renewal Report — 2026-12-02
+[HC] License Renewal Report — 2026-12-03
 Source: Monday.com + data.illinois.gov
 Cutoff: 04/30/2026
 
-REMOVE (already renewed):     709
+REMOVE (already renewed):     710
 KEEP (needs renewal):         0
-KEEP (no match in DFPR):      160
-Total needing renewal:        160
+KEEP (no match in DFPR):      159
+Total needing renewal:        159
 
---- Agents Who Renewed (709) ---
+--- Agents Who Renewed (710) ---
   Aaron Clark                         | expires 04/30/2028 (already renewed)
   Abby Koehn                          | expires 04/30/2028 (already renewed)
   Abdulahi Erinfolami                 | expires 04/30/2028 (already renewed)
@@ -231,6 +231,7 @@ Total needing renewal:        160
   Garland Robinson                    | expires 04/30/2028 (already renewed)
   Garret Glaser                       | expires 04/30/2028 (already renewed)
   Geogy George                        | expires 04/30/2028 (already renewed)
+  George Evangelou                    | expires 04/30/2028 (already renewed)
   Gina Sciore                         | expires 04/30/2028 (already renewed)
   Giovanna Smith                      | expires 04/30/2028 (already renewed)
   Glenn Sommer                        | expires 04/30/2028 (already renewed)
@@ -718,7 +719,7 @@ Total needing renewal:        160
   Zivile Andrius                      | expires 04/30/2028 (already renewed)
   Zoran Stanoev                       | expires 04/30/2028 (already renewed)
 
---- Unmatched DFPR (Manual Review) (197) ---
+--- Unmatched DFPR (Manual Review) (198) ---
   MELINDER JEFFREY                    | Exp: 04/30/2027
   HILL MIRIAM                         | Exp: 04/30/2028
   RHEBERGEN MARYBETH                  | Exp: 04/30/2028
@@ -739,6 +740,7 @@ Total needing renewal:        160
   CALVIN ANDREW                       | Exp: 04/30/2028
   PATEL KEVIN                         | Exp: 04/30/2028
   CRENSHAW ALAN                       | Exp: 04/30/2028
+  EVANGELOU GEORGE                    | Exp: 04/30/2028
   SHEARER SAMUEL                      | Exp: 04/30/2027
   POULOS THOMAS                       | Exp: 04/30/2027
   LAVECCHIA VINCENT                   | Exp: 04/30/2027
