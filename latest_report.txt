@@ -1,13 +1,13 @@
-[HC] License Renewal Report — 2026-12-07
+[HC] License Renewal Report — 2026-12-08
 Source: Monday.com + data.illinois.gov
 Cutoff: 04/30/2026
 
-REMOVE (already renewed):     619
+REMOVE (already renewed):     618
 KEEP (needs renewal):         0
-KEEP (no match in DFPR):      252
-Total needing renewal:        252
+KEEP (no match in DFPR):      253
+Total needing renewal:        253
 
---- Agents Who Renewed (619) ---
+--- Agents Who Renewed (618) ---
   Abby Koehn                          | expires 04/30/2028 (already renewed)
   Abdulahi Erinfolami                 | expires 04/30/2028 (already renewed)
   Adam Codilis                        | expires 04/30/2028 (already renewed)
@@ -240,7 +240,6 @@ Total needing renewal:        252
   Jann Tyler                          | expires 04/30/2028 (already renewed)
   Jasmine Eason                       | expires 04/30/2028 (already renewed)
   Jasmine Jude                        | expires 04/30/2028 (already renewed)
-  Jason King                          | expires 04/30/2028 (already renewed)
   Jason Press                         | expires 04/30/2028 (already renewed)
   Jazmin Cassio                       | expires 04/30/2028 (already renewed)
   Jeanette Schwarzbach                | expires 04/30/2028 (already renewed)
@@ -628,7 +627,7 @@ Total needing renewal:        252
   Zivile Andrius                      | expires 04/30/2028 (already renewed)
   Zoran Stanoev                       | expires 04/30/2028 (already renewed)
 
---- Unmatched DFPR (Manual Review) (532) ---
+--- Unmatched DFPR (Manual Review) (533) ---
   BOLLHOFFER ROBERT                   | Exp: 04/30/2028
   AVILA SANDRA                        | Exp: 04/30/2028
   DEPALMA ROBERT                      | Exp: 04/30/2028
@@ -638,6 +637,8 @@ Total needing renewal:        252
   HILL MIRIAM                         | Exp: 04/30/2028
   BARRE MELISSA                       | Exp: 04/30/2028
   LITTLE VIVIAN                       | Exp: 04/30/2028
+  WELLS LAKITA                        | Exp: 04/30/2028
+  WELLS LAKITA                        | Exp: 04/30/2028
   GERWEL MAGDALENA                    | Exp: 04/30/2028
   MONROY EDITH                        | Exp: 04/30/2028
   DEVINE MICHAEL                      | Exp: 04/30/2028
@@ -668,7 +669,6 @@ Total needing renewal:        252
   ORTEGA GRISELDA                     | Exp: 04/30/2028
   DEMIROVIC MERSUDIN                  | Exp: 04/30/2028
   ISBERG HALEA                        | Exp: 04/30/2028
-  KING JASON                          | Exp: 04/30/2028
   DAVIS PARIELLE                      | Exp: 04/30/2028
   WYATT JONATHAN ALLEN                | Exp: 04/30/2028
   WYATT JONATHAN ALLEN                | Exp: 04/30/2028
