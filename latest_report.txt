@@ -1,13 +1,13 @@
-[HC] License Renewal Report — 2026-12-09
+[HC] License Renewal Report — 2026-12-11
 Source: Monday.com + data.illinois.gov
 Cutoff: 04/30/2026
 
-REMOVE (already renewed):     802
+REMOVE (already renewed):     803
 KEEP (needs renewal):         0
 KEEP (no match in DFPR):      70
 Total needing renewal:        70
 
---- Agents Who Renewed (802) ---
+--- Agents Who Renewed (803) ---
   Aaron Clark                         | expires 04/30/2028 (already renewed)
   Abby Koehn                          | expires 04/30/2028 (already renewed)
   Abdulahi Erinfolami                 | expires 04/30/2028 (already renewed)
@@ -207,6 +207,7 @@ Total needing renewal:        70
   Diane Passannante                   | expires 04/30/2028 (already renewed)
   Dominika Sirant                     | expires 04/30/2028 (already renewed)
   Don Lewis                           | expires 04/30/2028 (already renewed)
+  Donna Patino                        | expires 04/30/2028 (already renewed)
   Dorian Najeeb                       | expires 04/30/2028 (already renewed)
   Dorthea Willingham                  | expires 04/30/2028 (already renewed)
   Drazenko Jozic                      | expires 04/30/2028 (already renewed)
@@ -841,7 +842,6 @@ Total needing renewal:        70
   AJEIGBE NURUDEEN                    | Exp: 04/30/2028
   ASHE KNAPP MONICA                   | Exp: 04/30/2028
   KIM CHOONG                          | Exp: 04/30/2028
-  BROWN NICOLE                        | Exp: 04/30/2028
   BEATY JENESSA                       | Exp: 04/30/2028
   SCHWERTZ KATHRYN                    | Exp: 04/30/2028
   SWETZ HUANG SARAH                   | Exp: 04/30/2028
@@ -875,6 +875,7 @@ Total needing renewal:        70
   THORPE JEAN                         | Exp: 04/30/2028
   O'HALLORAN KIMBERLY                 | Exp: 04/30/2028
   HO KIT                              | Exp: 04/30/2028
+  BROWN NICOLE                        | Exp: 04/30/2028
   HERROLD MARY                        | Exp: 04/30/2028
   HERROLD MARY                        | Exp: 04/30/2028
   HERROLD MARY                        | Exp: 04/30/2028
