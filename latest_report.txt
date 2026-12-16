@@ -2,12 +2,12 @@
 Source: Monday.com + data.illinois.gov
 Cutoff: 04/30/2026
 
-REMOVE (already renewed):     804
+REMOVE (already renewed):     803
 KEEP (needs renewal):         0
 KEEP (no match in DFPR):      71
 Total needing renewal:        71
 
---- Agents Who Renewed (804) ---
+--- Agents Who Renewed (803) ---
   Aaron Clark                         | expires 04/30/2028 (already renewed)
   Abby Koehn                          | expires 04/30/2028 (already renewed)
   Abdulahi Erinfolami                 | expires 04/30/2028 (already renewed)
@@ -552,7 +552,6 @@ Total needing renewal:        71
   Michael Ghantous                    | expires 04/30/2028 (already renewed)
   Michael Imhoff                      | expires 04/30/2028 (already renewed)
   Michael Lyvers                      | expires 04/30/2028 (already renewed)
-  Michael Manzuk                      | expires 04/30/2028 (already renewed)
   Michael O'Brien                     | expires 04/30/2028 (already renewed)
   Michael Stratigakis                 | expires 04/30/2028 (already renewed)
   Michael Vigna                       | expires 04/30/2027 (already renewed)
