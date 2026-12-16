@@ -1,13 +1,13 @@
-[HC] License Renewal Report — 2026-12-15
+[HC] License Renewal Report — 2026-12-16
 Source: Monday.com + data.illinois.gov
 Cutoff: 04/30/2026
 
-REMOVE (already renewed):     803
+REMOVE (already renewed):     804
 KEEP (needs renewal):         0
 KEEP (no match in DFPR):      71
 Total needing renewal:        71
 
---- Agents Who Renewed (803) ---
+--- Agents Who Renewed (804) ---
   Aaron Clark                         | expires 04/30/2028 (already renewed)
   Abby Koehn                          | expires 04/30/2028 (already renewed)
   Abdulahi Erinfolami                 | expires 04/30/2028 (already renewed)
@@ -382,6 +382,7 @@ Total needing renewal:        71
   Jonathan Hamilton                   | expires 04/30/2028 (already renewed)
   Jonathan Rusnak                     | expires 04/30/2028 (already renewed)
   Jonathan Schroeder                  | expires 04/30/2028 (already renewed)
+  Jonetta Clark                       | expires 04/30/2028 (already renewed)
   Jorge Flores                        | expires 04/30/2028 (already renewed)
   Joselyn Almburg                     | expires 04/30/2028 (already renewed)
   Joseph Henley                       | expires 04/30/2028 (already renewed)
