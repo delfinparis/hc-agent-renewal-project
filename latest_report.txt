@@ -1,11 +1,11 @@
-[HC] License Renewal Report — 2026-12-17
+[HC] License Renewal Report — 2026-12-18
 Source: Monday.com + data.illinois.gov
 Cutoff: 04/30/2026
 
 REMOVE (already renewed):     802
 KEEP (needs renewal):         0
-KEEP (no match in DFPR):      71
-Total needing renewal:        71
+KEEP (no match in DFPR):      70
+Total needing renewal:        70
 
 --- Agents Who Renewed (802) ---
   Aaron Clark                         | expires 04/30/2028 (already renewed)
