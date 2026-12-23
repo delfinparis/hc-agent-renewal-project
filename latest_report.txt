@@ -1,13 +1,13 @@
-[HC] License Renewal Report — 2026-12-22
+[HC] License Renewal Report — 2026-12-23
 Source: Monday.com + data.illinois.gov
 Cutoff: 04/30/2026
 
-REMOVE (already renewed):     802
+REMOVE (already renewed):     804
 KEEP (needs renewal):         0
 KEEP (no match in DFPR):      70
 Total needing renewal:        70
 
---- Agents Who Renewed (802) ---
+--- Agents Who Renewed (804) ---
   Aaron Clark                         | expires 04/30/2028 (already renewed)
   Abby Koehn                          | expires 04/30/2028 (already renewed)
   Abdulahi Erinfolami                 | expires 04/30/2028 (already renewed)
@@ -331,6 +331,7 @@ Total needing renewal:        70
   Jeffrey Melinder                    | expires 04/30/2027 (already renewed)
   Jeffrey Rice                        | expires 04/30/2028 (already renewed)
   Jenerra Fisher                      | expires 04/30/2028 (already renewed)
+  Jennifer Johnson                    | expires 04/30/2028 (already renewed)
   Jennifer Jones Moreland             | expires 04/30/2028 (already renewed)
   Jennifer Knuppel                    | expires 04/30/2028 (already renewed)
   Jennifer Ladzinski                  | expires 04/30/2028 (already renewed)
@@ -795,6 +796,7 @@ Total needing renewal:        70
   William Levinson                    | expires 04/30/2028 (already renewed)
   Wolfgang Suess                      | expires 04/30/2028 (already renewed)
   Xiaohui Chavez                      | expires 04/30/2028 (already renewed)
+  Xiomara Hammontree                  | expires 04/30/2028 (already renewed)
   Yaasmeen Rayford                    | expires 04/30/2028 (already renewed)
   Yaneth Damas                        | expires 04/30/2028 (already renewed)
   Yang Liu                            | expires 04/30/2028 (already renewed)
@@ -843,7 +845,6 @@ Total needing renewal:        70
   KIM CHOONG                          | Exp: 04/30/2028
   BEATY JENESSA                       | Exp: 04/30/2028
   SCHWERTZ KATHRYN                    | Exp: 04/30/2028
-  MARTINEZ CHACON EVER                | Exp: 04/30/2028
   SWETZ HUANG SARAH                   | Exp: 04/30/2028
   NITSCH MONICA                       | Exp: 04/30/2028
   RODRIGUEX WELLMAKER JESSICA         | Exp: 04/30/2028
@@ -855,6 +856,7 @@ Total needing renewal:        70
   LIAN BO                             | Exp: 04/30/2028
   RULE ALISON                         | Exp: 04/30/2028
   SPAHR LAUREN                        | Exp: 04/30/2028
+  MARTINEZ CHACON EVER                | Exp: 04/30/2028
   PETERSON JENNA                      | Exp: 04/30/2028
   CLARKE LEENA                        | Exp: 04/30/2028
   HILL DESIRAE                        | Exp: 04/30/2028
